@@ -24,3 +24,5 @@ air
 - =devenv.nix= - Development environment configuration
 - =.air.toml= - Hot-reload configuration
 - =secrets/= - Age-encrypted secrets (gitignored)
+
+** TODO go-backup script
