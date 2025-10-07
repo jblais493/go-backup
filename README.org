@@ -1,0 +1,26 @@
+#+title: go-backup
+
+A fully boilerplated Go project, ready for development!
+
+** Getting Started
+
+#+begin_src shell
+cd go-backup
+direnv allow
+devenv shell
+#+end_src
+
+** Development
+
+The project uses Air for hot-reloading:
+
+#+begin_src shell
+air
+#+end_src
+
+** Structure
+
+- =main.go= - Application entry point
+- =devenv.nix= - Development environment configuration
+- =.air.toml= - Hot-reload configuration
+- =secrets/= - Age-encrypted secrets (gitignored)
