@@ -1,21 +1,35 @@
 package main
 
 import (
-	"fmt"
-	// "github.com/charmbracelet/huh"
+	"os"
 )
 
-type BackupSource struct {
-	Name string
-	Path string
+type Directories struct {
+		"~/.config/"		
+		"~/.authinfo.gpg"		
+		"~/.gnupg/"		
+		"~/.password-store/"		
+		"~/.ssh/"		
+		"~/Accounting/"
+		"~/Catholic/"
+		"~/Documents/"		
+		"~/Downloads/"		
+		"~/Library/"
+		"~/Media/"		
+		"~/Pictures/"		
+		"~/Projects/"		
+		"~/Revere/"		
+		"~/nixos-config/"		
+		"~/org/"		
+		"~/secrets/"		
 }
 
-type BackupDestination {
-	Name string
-	Path string
-	Label string
+// Backup with rsync to local ssd plugged into machine
+func BackupRsync(params) returnType {
+		
 }
 
-func main() {
-	fmt.Println("Hello, World!")
+// Backup to offsite destination - Hetzner storagebox
+func BackupRestic(params) returnType {
+		
 }
